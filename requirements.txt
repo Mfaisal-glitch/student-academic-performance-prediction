@@ -1,8 +1,7 @@
-numpy
+
+streamlit
 pandas
+numpy
 matplotlib
 scikit-learn
-jupyter
-ucimlrepo
-python-docx
-python-pptx
+requests
